@@ -2,7 +2,7 @@
 
 **一个为 Galgame 与视觉小说爱好者打造的知识库**
 
-主站：[https://www.galgame.it/wiki](https://www.galgame.it/wiki)  
+主站：[https://www.galgamewiki.com/](https://www.galgamewiki.com/)  
 学术期刊：[https://journal.galgame.it](https://journal.galgame.it)  
 GitHub 仓库：[https://github.com/sombermengling/galgamewiki](https://github.com/sombermengling/galgamewiki)
 
